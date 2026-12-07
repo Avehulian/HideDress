@@ -32,7 +32,7 @@ dotnet build HideDress.sln -c Release
 ```
 
 The project references BepInEx, the game assemblies and KmyTarkovApi from
-`G:\Games\SPTarkov-4.1.6` by default; override the install path with
+`<SPT-4.1.6-install>` by default; override the install path with
 `-p:Spt416Dir=<install>`. Release builds stage `HideDress/build/package` and
 produce `HideDress/release/HideDress-<version>-SPT4.1.6.zip`.
 
